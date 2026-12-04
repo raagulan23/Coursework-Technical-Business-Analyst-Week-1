@@ -149,3 +149,12 @@ One row per group. The success column is ordered by that group's stated priority
 | 4 | SN-033 exclusion | **Raul** | The 5% figure must not enter any uplift case until it can be sourced. |
 | 5 | Notes-file duplication artefact | Data owner, TBC | Five or more verbatim repeats under different names. |
 | 6 | Blockers column confirmation | **Raul** | Priya Nair confirmed hers. Amina Rahman, Daniel Okoye and Gareth Evans have not yet confirmed or corrected theirs. |
+
+## Discovery questions
+1. Where does the current process break down across systems and channels, and what reflects real failure versus logging or sample artefacts?
+2. Which accounts and journeys fit self-service versus human judgement or specialist hand-offs, and how do `self_service_candidate`, `FA-03`, and `FA-13` align?
+3. Which baseline metrics matter most once coverage is confirmed—such as open-account follow-up rates, canonical statuses, `next_action_unclear` rules, and internal duplicate checks vs. customer contact?
+4. Where will the strongest 12-month ROI and P&L case come from across 5+ automations when separating time savings (`FA-01`, `FA-02`, `FA-04`, `FA-05`) from scenario-tested uplift (`FA-07`, `FA-08` on `FA-09` and `FA-06`) and estimating `FA-12` and `FA-13`?
+5. What could block adoption for reps, team leaders, or finance—such as self-service clean-up landing on agents, hidden workarounds, shift hand-offs, or walkthrough time limits?
+6. How do we trace validated findings into a **Pain → Need → Opportunity → Requirement** chain while excluding unverified notes, role-label errors, and duplicate entries?
+
